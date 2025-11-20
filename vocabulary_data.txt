@@ -1,0 +1,34 @@
+BEGIN_CATEGORY:Basic Greetings
+hello:A common greeting used when meeting someone
+goodbye:A farewell used when parting
+thank you:Expression of gratitude
+please:Polite request word
+sorry:Expression of apology
+welcome:Greeting for newcomers
+END_CATEGORY
+
+BEGIN_CATEGORY:Common Verbs
+eat:To consume food
+drink:To consume liquid
+sleep:To rest in a state of sleep
+read:To look at and understand written words
+write:To mark letters or words on a surface
+run:To move quickly on foot
+walk:To move at a regular pace
+talk:To speak or converse
+listen:To pay attention to sound
+learn:To gain knowledge or skill
+END_CATEGORY
+
+BEGIN_CATEGORY:Everyday Objects
+book:Written or printed work with pages
+pen:Instrument for writing with ink
+phone:Electronic device for communication
+computer:Electronic device for processing data
+chair:Furniture for sitting
+table:Furniture with flat top and legs
+water:Clear liquid essential for life
+food:Substance consumed for nutrition
+house:Building for people to live in
+car:Road vehicle with an engine
+END_CATEGORY
